@@ -1,0 +1,264 @@
+{
+ "": [
+  200,
+  {
+   "forms": [
+    [
+     "get",
+     "/search"
+    ]
+   ],
+   "headings": [
+    "Search results"
+   ],
+   "images": [],
+   "links": [
+    "/",
+    "#",
+    "/breads/",
+    "/locations/",
+    "/blog/",
+    "/gallery/",
+    "/contact-us/",
+    "/about/",
+    "https://github.com/wagtail/wagtail",
+    "https://twitter.com/wagtailcms",
+    "https://wagtail.org/"
+   ],
+   "text": "Wagtail demo bakery The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Search results You didn’t search for anything! Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "title": "Wagtail demo bakery"
+  }
+ ],
+ "?q=baguette": [
+  200,
+  {
+   "forms": [
+    [
+     "get",
+     "/search"
+    ]
+   ],
+   "headings": [
+    "Search results",
+    "Bread Baguette"
+   ],
+   "images": [],
+   "links": [
+    "/",
+    "#",
+    "/breads/",
+    "/locations/",
+    "/blog/",
+    "/gallery/",
+    "/contact-us/",
+    "/about/",
+    "/breads/baguette-french-stick-french-bread/",
+    "https://github.com/wagtail/wagtail",
+    "https://twitter.com/wagtailcms",
+    "https://wagtail.org/"
+   ],
+   "text": "Wagtail demo bakery The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Search results You searched for “baguette” Bread Baguette Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "title": "Wagtail demo bakery"
+  }
+ ],
+ "?q=bread": [
+  200,
+  {
+   "forms": [
+    [
+     "get",
+     "/search"
+    ]
+   ],
+   "headings": [
+    "Search results",
+    "Bread Bagel",
+    "Bread Black bread",
+    "Blog post: Bread and Circuses",
+    "Blog post: The Great Icelandic Baking Show",
+    "Blog post: The Joy of (Baking) Soda",
+    "Blog post: The Greatest Thing Since Sliced Bread"
+   ],
+   "images": [],
+   "links": [
+    "/",
+    "#",
+    "/breads/",
+    "/locations/",
+    "/blog/",
+    "/gallery/",
+    "/contact-us/",
+    "/about/",
+    "/breads/bagel/",
+    "/breads/black-bread/",
+    "/blog/bread-circuses/",
+    "/blog/icelandic-baking/",
+    "/blog/joy-baking-soda/",
+    "/blog/sliced-bread/",
+    "https://github.com/wagtail/wagtail",
+    "https://twitter.com/wagtailcms",
+    "https://wagtail.org/"
+   ],
+   "text": "Wagtail demo bakery The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "title": "Wagtail demo bakery"
+  }
+ ],
+ "?q=bread&page=2": [
+  200,
+  {
+   "forms": [
+    [
+     "get",
+     "/search"
+    ]
+   ],
+   "headings": [
+    "Search results",
+    "Bread Bagel",
+    "Bread Black bread",
+    "Blog post: Bread and Circuses",
+    "Blog post: The Great Icelandic Baking Show",
+    "Blog post: The Joy of (Baking) Soda",
+    "Blog post: The Greatest Thing Since Sliced Bread"
+   ],
+   "images": [],
+   "links": [
+    "/",
+    "#",
+    "/breads/",
+    "/locations/",
+    "/blog/",
+    "/gallery/",
+    "/contact-us/",
+    "/about/",
+    "/breads/bagel/",
+    "/breads/black-bread/",
+    "/blog/bread-circuses/",
+    "/blog/icelandic-baking/",
+    "/blog/joy-baking-soda/",
+    "/blog/sliced-bread/",
+    "https://github.com/wagtail/wagtail",
+    "https://twitter.com/wagtailcms",
+    "https://wagtail.org/"
+   ],
+   "text": "Wagtail demo bakery The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "title": "Wagtail demo bakery"
+  }
+ ],
+ "?q=bread&page=x": [
+  200,
+  {
+   "forms": [
+    [
+     "get",
+     "/search"
+    ]
+   ],
+   "headings": [
+    "Search results",
+    "Bread Bagel",
+    "Bread Black bread",
+    "Blog post: Bread and Circuses",
+    "Blog post: The Great Icelandic Baking Show",
+    "Blog post: The Joy of (Baking) Soda",
+    "Blog post: The Greatest Thing Since Sliced Bread"
+   ],
+   "images": [],
+   "links": [
+    "/",
+    "#",
+    "/breads/",
+    "/locations/",
+    "/blog/",
+    "/gallery/",
+    "/contact-us/",
+    "/about/",
+    "/breads/bagel/",
+    "/breads/black-bread/",
+    "/blog/bread-circuses/",
+    "/blog/icelandic-baking/",
+    "/blog/joy-baking-soda/",
+    "/blog/sliced-bread/",
+    "https://github.com/wagtail/wagtail",
+    "https://twitter.com/wagtailcms",
+    "https://wagtail.org/"
+   ],
+   "text": "Wagtail demo bakery The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "title": "Wagtail demo bakery"
+  }
+ ],
+ "?q=iceland": [
+  200,
+  {
+   "forms": [
+    [
+     "get",
+     "/search"
+    ]
+   ],
+   "headings": [
+    "Search results",
+    "Location: Hof",
+    "Location: Reykjavik",
+    "Location: Vik",
+    "Location: Selfoss",
+    "Location: Höfn",
+    "Location: Akranes",
+    "Blog post: The Great Icelandic Baking Show"
+   ],
+   "images": [],
+   "links": [
+    "/",
+    "#",
+    "/breads/",
+    "/locations/",
+    "/blog/",
+    "/gallery/",
+    "/contact-us/",
+    "/about/",
+    "/locations/new-york/",
+    "/locations/reykjavik/",
+    "/locations/london/",
+    "/locations/wellington/",
+    "/locations/hofn/",
+    "/locations/akranes/",
+    "/blog/icelandic-baking/",
+    "https://github.com/wagtail/wagtail",
+    "https://twitter.com/wagtailcms",
+    "https://wagtail.org/"
+   ],
+   "text": "Wagtail demo bakery The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Search results You searched for “iceland” Location: Hof Location: Reykjavik Location: Vik Location: Selfoss Location: Höfn Location: Akranes Blog post: The Great Icelandic Baking Show Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "title": "Wagtail demo bakery"
+  }
+ ],
+ "?q=zzzznothing": [
+  200,
+  {
+   "forms": [
+    [
+     "get",
+     "/search"
+    ]
+   ],
+   "headings": [
+    "Search results"
+   ],
+   "images": [],
+   "links": [
+    "/",
+    "#",
+    "/breads/",
+    "/locations/",
+    "/blog/",
+    "/gallery/",
+    "/contact-us/",
+    "/about/",
+    "https://github.com/wagtail/wagtail",
+    "https://twitter.com/wagtailcms",
+    "https://wagtail.org/"
+   ],
+   "text": "Wagtail demo bakery The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Search results No results found Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "title": "Wagtail demo bakery"
+  }
+ ]
+}

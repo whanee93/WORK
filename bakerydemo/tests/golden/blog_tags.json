@@ -1,0 +1,111 @@
+{
+ "/blog/?page=2": [
+  200,
+  {
+   "forms": [
+    [
+     "get",
+     "/search"
+    ]
+   ],
+   "headings": [
+    "Blog",
+    "The Great Icelandic Baking Show",
+    "Desserts with Benefits",
+    "Bread and Circuses",
+    "The Joy of (Baking) Soda",
+    "The Greatest Thing Since Sliced Bread",
+    "Tracking Wild Yeast"
+   ],
+   "images": [
+    [
+     "/media/images/Olandshvedebrod_6082070226.<h>.fill-850x450-c50_J8Jfzuz.jpg",
+     "Ølandshvedebrød"
+    ],
+    [
+     "/media/images/bostoncream.<h>.fill-850x450-c50_ZhTtGpv.jpg",
+     "Boston Cream Pie"
+    ],
+    [
+     "/media/images/Bedouins_making_bread.<h>.fill-850x450-c50_KwRqMBK.jpg",
+     "Bedouins"
+    ],
+    [
+     "/media/images/bakingsoda.<h>.fill-850x450-c50_xbsn9XB.jpg",
+     "Baking Soda"
+    ],
+    [
+     "/media/images/sliced.<h>.fill-850x450-c50_of8zgAb.jpg",
+     "Sandwich Bread"
+    ],
+    [
+     "/media/images/yeast.<h>.fill-850x450-c50_9lrjCi0.jpg",
+     "Yeast"
+    ]
+   ],
+   "links": [
+    "/",
+    "#",
+    "/breads/",
+    "/locations/",
+    "/blog/",
+    "/gallery/",
+    "/contact-us/",
+    "/about/",
+    "/",
+    "/blog/tags/baking",
+    "/blog/tags/dessert",
+    "/blog/tags/fermentation",
+    "/blog/tags/fire",
+    "/blog/tags/grain",
+    "/blog/tags/sandwich",
+    "/blog/tags/soda",
+    "/blog/tags/yeast",
+    "/blog/icelandic-baking/",
+    "/blog/desserts-benefits/",
+    "/blog/bread-circuses/",
+    "/blog/joy-baking-soda/",
+    "/blog/sliced-bread/",
+    "/blog/wild-yeast/",
+    "https://github.com/wagtail/wagtail",
+    "https://twitter.com/wagtailcms",
+    "https://wagtail.org/"
+   ],
+   "text": "Wagtail demo bakery Wagtail Bakeries Blog The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About There are no blog posts tagged with \"bread\" There are no blog posts tagged with \"no-such-tag\" Home Blog Blog Welcome to our blog baking dessert fermentation fire grain sandwich soda yeast The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "title": "Wagtail demo bakery\n            \n            \n                Wagtail Bakeries Blog"
+  }
+ ],
+ "/blog/tags/": [
+  302,
+  {
+   "forms": [],
+   "headings": [],
+   "images": [],
+   "links": [],
+   "text": "",
+   "title": null
+  }
+ ],
+ "/blog/tags/bread/": [
+  302,
+  {
+   "forms": [],
+   "headings": [],
+   "images": [],
+   "links": [],
+   "text": "",
+   "title": null
+  }
+ ],
+ "/blog/tags/no-such-tag/": [
+  302,
+  {
+   "forms": [],
+   "headings": [],
+   "images": [],
+   "links": [],
+   "text": "",
+   "title": null
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "fields": [
+  [
+   "subject",
+   "Subject",
+   "singleline",
+   true
+  ],
+  [
+   "your_name",
+   "Your Name",
+   "singleline",
+   true
+  ],
+  [
+   "your_email",
+   "Your Email",
+   "email",
+   true
+  ],
+  [
+   "purpose",
+   "Purpose",
+   "dropdown",
+   true
+  ],
+  [
+   "body",
+   "Body",
+   "multiline",
+   true
+  ]
+ ],
+ "invalid": [
+  200,
+  true
+ ],
+ "valid": [
+  200,
+  {
+   "forms": [
+    [
+     "get",
+     "/search"
+    ],
+    [
+     "POST",
+     "/contact-us/"
+    ]
+   ],
+   "headings": [
+    "Contact Us"
+   ],
+   "images": [],
+   "links": [
+    "/",
+    "#",
+    "/breads/",
+    "/locations/",
+    "/blog/",
+    "/gallery/",
+    "/contact-us/",
+    "/about/",
+    "/",
+    "https://github.com/wagtail/wagtail",
+    "https://twitter.com/wagtailcms",
+    "https://wagtail.org/"
+   ],
+   "text": "Wagtail demo bakery Contact Us The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Home Contact Us Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * hello What's on your mind? Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "title": "Wagtail demo bakery\n            \n            \n                Contact Us"
+  },
+  0
+ ]
+}

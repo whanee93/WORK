@@ -193,3 +193,6 @@ WAGTAIL_CONTENT_LANGUAGES = LANGUAGES = [
     ("de", "Deutsch"),
     ("ar", "العربيّة"),
 ]
+
+# 기능 테스트는 기준점 DB 복사본 위에서 돈다
+TEST_RUNNER = "bakerydemo.tests.runner.BaselineRunner"

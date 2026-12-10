@@ -1,0 +1,68 @@
+{
+ "/breads/no-such-bread/": [
+  404,
+  {
+   "forms": [
+    [
+     "get",
+     "/search"
+    ]
+   ],
+   "headings": [
+    "Page not found",
+    "Sorry, this page could not be found."
+   ],
+   "images": [],
+   "links": [
+    "/",
+    "#",
+    "/breads/",
+    "/locations/",
+    "/blog/",
+    "/gallery/",
+    "/contact-us/",
+    "/about/",
+    "https://github.com/wagtail/wagtail",
+    "https://twitter.com/wagtailcms",
+    "https://wagtail.org/"
+   ],
+   "text": "Wagtail demo bakery The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Page not found Sorry, this page could not be found. Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "title": "Wagtail demo bakery"
+  }
+ ],
+ "/no-such-page/": [
+  404,
+  {
+   "forms": [
+    [
+     "get",
+     "/search"
+    ]
+   ],
+   "headings": [
+    "Page not found",
+    "Sorry, this page could not be found."
+   ],
+   "images": [],
+   "links": [
+    "/",
+    "#",
+    "/breads/",
+    "/locations/",
+    "/blog/",
+    "/gallery/",
+    "/contact-us/",
+    "/about/",
+    "https://github.com/wagtail/wagtail",
+    "https://twitter.com/wagtailcms",
+    "https://wagtail.org/"
+   ],
+   "text": "Wagtail demo bakery The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Page not found Sorry, this page could not be found. Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "title": "Wagtail demo bakery"
+  }
+ ],
+ "/sitemap.xml": [
+  200,
+  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">\n<url><loc>http://127.0.0.1:8000/</loc></url><url><loc>http://127.0.0.1:8000/breads/</loc></url><url><loc>http://127.0.0.1:8000/breads/anadama-bread/</loc></url><url><loc>http://127.0.0.1:8000/breads/anpan/</loc></url><url><loc>http://127.0.0.1:8000/breads/appam-hoppers/</loc></url><url><loc>http://127.0.0.1:8000/breads/arepa/</loc></url><url><loc>http://127.0.0.1:8000/breads/bagel/</loc></url><url><loc>http://127.0.0.1:8000/breads/baguette-french-stick-french-bread/</loc></url><url><loc>http://127.0.0.1:8000/breads/bammy/</loc></url><url><loc>http://127.0.0.1:8000/breads/bazin/</loc></url><url><loc>http://127.0.0.1:8000/breads/bhakri/</loc></url><url><loc>http://127.0.0.1:8000/breads/black-bread/</loc></url><url><loc>http://127.0.0.1:8000/breads/bolani/</loc></url><url><loc>http://127.0.0.1:8000/locations/</loc></url><url><loc>http://127.0.0.1:8000/locations/new-york/</loc></url><url><loc>http://127.0.0.1:8000/locations/reykjavik/</loc></url><url><loc>http://127.0.0.1:8000/locations/london/</loc></url><url><loc>http://127.0.0.1:8000/locations/wellington/</loc></url><url><loc>http://127.0.0.1:8000/locations/hofn/</loc></url><url><loc>http://127.0.0.1:8000/locations/akranes/</loc></url><url><loc>http://127.0.0.1:8000/blog/</loc></url><url><loc>http://127.0.0.1:8000/blog/wild-yeast/</loc></url><url><loc>http://127.0.0.1:8000/blog/bread-circuses/</loc></url><url><loc>http://127.0.0.1:8000/blog/icelandic-baking/</loc></url><url><loc>http://127.0.0.1:8000/blog/joy-baking-soda/</loc></url><url><loc>http://127.0.0.1:8000/blog/sliced-bread/</loc></url><url><loc>http://127.0.0.1:8000/blog/desserts-benefits/</loc></url><url><loc>http://127.0.0.1:8000/gallery/</loc></url><url><loc>http://127.0.0.1:8000/contact-us/</loc></url><url><loc>http://127.0.0.1:8000/about/</loc></url>\n</urlset>\n"
+ ]
+}
